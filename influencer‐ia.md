@@ -2,6 +2,8 @@
 
 Este documento detalla la arquitectura, tecnologías y el flujo de trabajo del proyecto **AI Influencer Studio**, una plataforma automatizada para la generación de contenido multimedia para influencers utilizando Inteligencia Artificial.
 
+[Influencer AI](https://influencer.aiporvos.com/)
+
 ---
 
 ## 🛠️ Stack Tecnológico
