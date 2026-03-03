@@ -37,6 +37,12 @@ El frontend actúa como el portal de entrada de datos primarios.
 4. **Diseño Responsivo:** Adaptabilidad para dispositivos móviles y escritorio mediante Media Queries y un sistema de cuadrícula flexible.
 
 ---
+<img width="617" height="945" alt="image" src="https://github.com/user-attachments/assets/7db520c2-c46c-440a-9262-e81e8aeab755" />
+
+
+
+
+---
 
 ## ⚙️ Flujo Lógico en n8n (El Workflow)
 
@@ -63,6 +69,15 @@ El flujo de trabajo se divide en etapas críticas que transforman una idea en co
 ### **Fase 5: Persistencia y Notificación**
 *   **Data Table:** Se registra cada publicación con su estado (`programado` o `listo`), links multimedia y metadatos.
 *   **Gmail Notification:** Al finalizar todo el proceso, se envía un correo al usuario con el enlace directo al contenido generado para su descarga o revisión.
+
+---
+
+<img width="1397" height="746" alt="image" src="https://github.com/user-attachments/assets/44785575-7038-40d5-b6e3-9fa61718532a" />
+
+<img width="922" height="286" alt="image" src="https://github.com/user-attachments/assets/0337867f-fe73-4fbe-80e0-174b3e4b1e1f" />
+
+<img width="1171" height="407" alt="image" src="https://github.com/user-attachments/assets/5c0fc6b2-3bbc-4636-af5f-a8d370bfd6b9" />
+
 
 ---
 
